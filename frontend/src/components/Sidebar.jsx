@@ -43,16 +43,11 @@ function Sidebar({
       >
         <div className="sidebar-header">
           <div className="sidebar-brand">
-            <div className="sidebar-logo-wrap">
-              <img
-                src="/arshith-logo.png"
-                alt="ARSHITH"
-                className="sidebar-logo"
-              />
-            </div>
-            {!collapsed && (
-              <span className="sidebar-brand-text">ArshithWifi</span>
-            )}
+            <img
+              src="/arshith-logo.png"
+              alt="ARSHITH Wifi"
+              className="sidebar-logo"
+            />
           </div>
 
           <button
